@@ -3,7 +3,7 @@ title: "AI 社員にメールの送信と「会社の決まり」の書き換え
 emoji: "🛑"
 type: "tech"
 topics: ["claudecode", "ai", "agent", "python"]
-published: false
+published: true
 ---
 
 小さな会社で、Claude Code を「AI 社員」として毎日決まった時間に動かしています。人がいない間も動くので、**やってはいけないことは、お願いではなく仕組みで止める**必要がありました。
