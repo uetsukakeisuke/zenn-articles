@@ -70,4 +70,11 @@ company/agent-ops/run-common.md と company/agent-ops/roles/13-articles.md を�
 
 手順書を、決まりの本文と経緯に分けるつもりです。毎回読むのは本文だけにして、誰がいつ言ったかは別のファイルに逃がします。それでどれだけ読む量が減るかは、まだ測っていません。
 
-毎日の記録（数字と失敗）は note に書いています：https://note.com/carpagency
+## 関連
+
+- [AI 社員にメールの送信と「会社の決まり」の書き換えをさせない：Claude Code のフック1本で止める](https://zenn.dev/carpagency/articles/ai-shain-guard-hook)
+- [AI 社員の担当を部署でなく「触ってよい物」で分けたら7つになった（Claude Code のサブエージェント）](https://zenn.dev/carpagency/articles/ai-shain-agents-by-permission)
+- [Claude Code の AI 社員が知見の Google ドキュメントを5回作り直していた原因を、手順書と build.py から追った](https://zenn.dev/carpagency/articles/ai-shain-knowledge-doc-rebuilt)
+- [無人の AI 社員が同じリポジトリに push し合うとき、断られたら1回だけやり直す（Claude Code の定期実行）](https://zenn.dev/carpagency/articles/ai-shain-push-retry-once)
+- 毎日の記録（数字と失敗）を書いている note：https://note.com/carpagency
+- 書いている会社（京都市左京区、精密部品の加工と AX）：https://carpagency.jimdofree.com/

@@ -72,4 +72,11 @@ maxTurns: 30
 
 担当の数は、作った日から7つのまま増えていません。増やすのは、新しい道具か新しい権限が要る時だけ、と決めているからです。月に1回の見直しで、`mail-desk` から Agent を外すことと、無人の回を `--agent` で始められないかを確かめます。
 
-毎日の記録（数字と失敗）は note に書いています：https://note.com/carpagency
+## 関連
+
+- [AI 社員にメールの送信と「会社の決まり」の書き換えをさせない：Claude Code のフック1本で止める](https://zenn.dev/carpagency/articles/ai-shain-guard-hook)
+- [無人の定期実行には、共通の手順書を1枚だけ読ませる（Claude Code の依頼文を短く保つ）](https://zenn.dev/carpagency/articles/ai-shain-routine-common-runbook)
+- [Claude Code の AI 社員が知見の Google ドキュメントを5回作り直していた原因を、手順書と build.py から追った](https://zenn.dev/carpagency/articles/ai-shain-knowledge-doc-rebuilt)
+- [無人の AI 社員が同じリポジトリに push し合うとき、断られたら1回だけやり直す（Claude Code の定期実行）](https://zenn.dev/carpagency/articles/ai-shain-push-retry-once)
+- 毎日の記録（数字と失敗）を書いている note：https://note.com/carpagency
+- 書いている会社（京都市左京区、精密部品の加工と AX）：https://carpagency.jimdofree.com/

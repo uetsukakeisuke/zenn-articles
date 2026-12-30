@@ -1,5 +1,5 @@
 ---
-title: "AI 社員が知見の Google ドキュメントを5回作り直していた原因を、手順書と build.py から追った"
+title: "Claude Code の AI 社員が知見の Google ドキュメントを5回作り直していた原因を、手順書と build.py から追った"
 emoji: "🗑"
 type: "tech"
 topics: ["claudecode", "ai", "agent", "googledocs"]
@@ -186,4 +186,11 @@ MCP の道具の名前（`mcp__Google_Drive__trash_file` など）と引数を�
 
 フックが取り込まれたら、止めた回数を定期実行の記録から数えます。毎朝の点検が実際に Google の道具を使えているかを、最初の数日の記録で確かめます。
 
-毎日の記録（数字と失敗）は note に書いています：https://note.com/carpagency
+## 関連
+
+- [AI 社員にメールの送信と「会社の決まり」の書き換えをさせない：Claude Code のフック1本で止める](https://zenn.dev/carpagency/articles/ai-shain-guard-hook)
+- [AI 社員の担当を部署でなく「触ってよい物」で分けたら7つになった（Claude Code のサブエージェント）](https://zenn.dev/carpagency/articles/ai-shain-agents-by-permission)
+- [無人の定期実行には、共通の手順書を1枚だけ読ませる（Claude Code の依頼文を短く保つ）](https://zenn.dev/carpagency/articles/ai-shain-routine-common-runbook)
+- [無人の AI 社員が同じリポジトリに push し合うとき、断られたら1回だけやり直す（Claude Code の定期実行）](https://zenn.dev/carpagency/articles/ai-shain-push-retry-once)
+- 毎日の記録（数字と失敗）を書いている note：https://note.com/carpagency
+- 書いている会社（京都市左京区、精密部品の加工と AX）：https://carpagency.jimdofree.com/

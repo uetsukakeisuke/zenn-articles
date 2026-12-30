@@ -1,5 +1,5 @@
 ---
-title: "無人の AI 社員が同じリポジトリに push し合うとき、断られたら1回だけやり直す"
+title: "無人の AI 社員が同じリポジトリに push し合うとき、断られたら1回だけやり直す（Claude Code の定期実行）"
 emoji: "🛑"
 type: "tech"
 topics: ["claudecode", "git", "github", "ai"]
@@ -73,4 +73,11 @@ rebase でなく merge にしたのは、やり直しの途中で衝突に出会
 
 枝に逃がした物の拾い方は、まだ決まっていません。次は、朝の報告の回が claude/ で始まる枝のうち本線に入っていないコミットを数えて載せる形を試すつもりです。
 
-運用の記録（数字と失敗）は note に書いています：https://note.com/carpagency
+## 関連
+
+- [AI 社員にメールの送信と「会社の決まり」の書き換えをさせない：Claude Code のフック1本で止める](https://zenn.dev/carpagency/articles/ai-shain-guard-hook)
+- [AI 社員の担当を部署でなく「触ってよい物」で分けたら7つになった（Claude Code のサブエージェント）](https://zenn.dev/carpagency/articles/ai-shain-agents-by-permission)
+- [無人の定期実行には、共通の手順書を1枚だけ読ませる（Claude Code の依頼文を短く保つ）](https://zenn.dev/carpagency/articles/ai-shain-routine-common-runbook)
+- [Claude Code の AI 社員が知見の Google ドキュメントを5回作り直していた原因を、手順書と build.py から追った](https://zenn.dev/carpagency/articles/ai-shain-knowledge-doc-rebuilt)
+- 毎日の記録（数字と失敗）を書いている note：https://note.com/carpagency
+- 書いている会社（京都市左京区、精密部品の加工と AX）：https://carpagency.jimdofree.com/

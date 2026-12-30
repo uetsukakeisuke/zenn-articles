@@ -132,3 +132,12 @@ BLOCKED_BASH = [
 - 人のいない時間に動く AI ほど、止める仕組みが先に要ります。
 
 この仕組みを含む AI 社員の一式（担当の定義、業務の手順、このフック）は、日本の小さな会社向けに整えて配る準備をしています。
+
+## 関連
+
+- [AI 社員の担当を部署でなく「触ってよい物」で分けたら7つになった（Claude Code のサブエージェント）](https://zenn.dev/carpagency/articles/ai-shain-agents-by-permission)
+- [無人の定期実行には、共通の手順書を1枚だけ読ませる（Claude Code の依頼文を短く保つ）](https://zenn.dev/carpagency/articles/ai-shain-routine-common-runbook)
+- [Claude Code の AI 社員が知見の Google ドキュメントを5回作り直していた原因を、手順書と build.py から追った](https://zenn.dev/carpagency/articles/ai-shain-knowledge-doc-rebuilt)
+- [無人の AI 社員が同じリポジトリに push し合うとき、断られたら1回だけやり直す（Claude Code の定期実行）](https://zenn.dev/carpagency/articles/ai-shain-push-retry-once)
+- 毎日の記録（数字と失敗）を書いている note：https://note.com/carpagency
+- 書いている会社（京都市左京区、精密部品の加工と AX）：https://carpagency.jimdofree.com/
